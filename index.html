@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PEI II — Plano de Integração Interdisciplinar (2026.2)</title>
+  <meta name="description"
+    content="Plano de Integração Interdisciplinar para o Projeto Extensionista Integrador II (2026.2) - Modelo de convergência curricular.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Liquid Background Effects -->
+  <div class="liquid-bg">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="blob blob-4"></div>
+  </div>
+
+  <!-- Main Container -->
+  <div class="app-container">
+
+    <!-- Top Navigation Header -->
+    <header class="glass-header">
+      <div class="header-content">
+        <div class="brand">
+          <div class="brand-icon"><i class="fa-solid fa-diagram-project"></i></div>
+          <div>
+            <h1>PEI II — Integração Interdisciplinar</h1>
+            <p class="subtitle">6º Período • Semestre 2026.2 • 60 Horas Extensionistas</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button class="btn btn-presentation" id="startPresentationBtn">
+            <i class="fa-solid fa-play"></i> Modo Apresentação
+          </button>
+          <button class="btn btn-glass" id="toggleThemeBtn" title="Alternar Brilho do Vidro">
+            <i class="fa-solid fa-sun"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="glass-tabs">
+        <button class="tab-btn active" data-tab="diagnostico">
+          <i class="fa-solid fa-chart-pie"></i> Diagnóstico
+        </button>
+        <button class="tab-btn" data-tab="matriz">
+          <i class="fa-solid fa-cubes"></i> Matriz 6º Período
+        </button>
+        <button class="tab-btn" data-tab="prioridades">
+          <i class="fa-solid fa-list-check"></i> Prioridades
+        </button>
+        <button class="tab-btn" data-tab="cronograma">
+          <i class="fa-solid fa-calendar-days"></i> Cronograma
+        </button>
+        <button class="tab-btn" data-tab="docentes">
+          <i class="fa-solid fa-chalkboard-user"></i> Acordos Docentes
+        </button>
+        <button class="tab-btn" data-tab="dossie">
+          <i class="fa-solid fa-folder-open"></i> Dossiê (Artefatos)
+        </button>
+        <button class="tab-btn" data-tab="texto-oficial">
+          <i class="fa-solid fa-file-pen"></i> Texto do Plano
+        </button>
+      </nav>
+    </header>
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="main-content">
+
+      <!-- SECTION 1: DIAGNÓSTICO -->
+      <section id="diagnostico" class="tab-content active">
+        <div class="hero-card glass-card">
+          <div class="hero-badge"><i class="fa-solid fa-bullseye"></i> Componente de Convergência Curricular</div>
+          <h2>Transformando o MVP em Solução Final Validada</h2>
+          <p>O <strong>Projeto Extensionista Integrador II (PEI II)</strong> possui 60h de extensão e finaliza, testa,
+            valida, documenta e apresenta a solução de software iniciada no PEI I para uma instituição externa.</p>
+        </div>
+
+        <div class="grid-2col">
+          <div class="glass-card">
+            <div class="card-header">
+              <div class="icon-box icon-purple"><i class="fa-solid fa-arrow-up-wide-short"></i></div>
+              <div>
+                <h3>Integração Vertical</h3>
+                <span class="badge badge-purple">Conhecimentos de Períodos Anteriores</span>
+              </div>
+            </div>
+            <p>Aplicação contínua dos conhecimentos consolidados em semestres anteriores:</p>
+            <ul class="glass-list">
+              <li><i class="fa-solid fa-check"></i> <strong>PEI I:</strong> Requisitos e MVP validado inicialmente</li>
+              <li><i class="fa-solid fa-check"></i> <strong>Engenharia de Software I e II:</strong> Arquitetura e
+                modelagem</li>
+              <li><i class="fa-solid fa-check"></i> <strong>Programação Web I e II & BD:</strong> Desenvolvimento e
+                persistência</li>
+              <li><i class="fa-solid fa-check"></i> <strong>Segurança da Informação:</strong> Proteção de dados e
+                autenticação</li>
+            </ul>
+          </div>
+
+          <div class="glass-card accent-border">
+            <div class="card-header">
+              <div class="icon-box icon-cyan"><i class="fa-solid fa-arrows-split-up-and-left"></i></div>
+              <div>
+                <h3>Integração Horizontal (NOVO)</h3>
+                <span class="badge badge-cyan">Disciplinas Simultâneas (6º Período 2026.2)</span>
+              </div>
+            </div>
+            <p>Colaboração efetiva com os componentes em curso no semestre:</p>
+            <ul class="glass-list">
+              <li><i class="fa-solid fa-brain"></i> <strong>Inteligência Artificial</strong></li>
+              <li><i class="fa-solid fa-mobile-screen-button"></i> <strong>Prog. p/ Dispositivos Móveis II</strong></li>
+              <li><i class="fa-solid fa-shield-halved"></i> <strong>Qualidade de Software</strong></li>
+              <li><i class="fa-solid fa-language"></i> <strong>Inglês para Fins Acadêmicos</strong></li>
+              <li><i class="fa-solid fa-leaf"></i> <strong>Resp. Socioambiental e Pol. Públicas</strong></li>
+              <li><i class="fa-solid fa-scale-balanced"></i> <strong>Direitos Humanos</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Comparative Alert Banner -->
+        <div class="glass-card info-banner">
+          <div class="banner-icon"><i class="fa-solid fa-lightbulb"></i></div>
+          <div class="banner-text">
+            <h4>Principal Conclusão do Diagnóstico</h4>
+            <p>Hoje, o Plano de Ensino descreve detalhadamente a <em>Integração Vertical</em>, mas precisa evoluir para
+              demonstrar com clareza a <em>Integração Horizontal</em> com as 6 disciplinas simultâneas do 6º período em
+              2026.2, garantindo que o estudante não tenha duplicidade de trabalho.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: MATRIZ DE INTEGRAÇÃO (6º PERÍODO) -->
+      <section id="matriz" class="tab-content">
+        <div class="section-title">
+          <h2>Matriz de Integração — 6º Período (2026.2)</h2>
+          <p>Explore como cada disciplina simultânea contribui para o software e quais evidências são geradas.</p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="filter-bar glass-panel">
+          <div class="search-input">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="matrizSearch" placeholder="Buscar por disciplina, contribuição ou produto...">
+          </div>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">Todas</button>
+            <button class="filter-btn" data-filter="essencial">Essenciais</button>
+            <button class="filter-btn" data-filter="tecnica">Técnicas</button>
+            <button class="filter-btn" data-filter="humanas">Humanas / Eletivas</button>
+          </div>
+        </div>
+
+        <div class="matrix-grid" id="matrixGrid">
+
+          <!-- Qualidade de Software -->
+          <div class="matrix-card glass-card" data-category="essencial tecnica">
+            <div class="card-top">
+              <span class="badge badge-rose"><i class="fa-solid fa-star"></i> Integração Essencial</span>
+              <span class="disc-code">6º Período</span>
+            </div>
+            <h3><i class="fa-solid fa-vial"></i> Qualidade de Software</h3>
+            <div class="contrib-box">
+              <h4><i class="fa-solid fa-gear"></i> Como contribui</h4>
+              <p>Definição de critérios de qualidade, casos de teste, plano de testes funcionais e integrados, registros
+                de falhas, avaliação de usabilidade e acompanhamento de correções.</p>
+            </div>
+            <div class="evidence-box">
+              <h4><i class="fa-solid fa-file-contract"></i> Evidência Interdisciplinar</h4>
+              <p>Plano de testes, matriz de rastreabilidade (requisitos x testes), relatório de falhas e checklist de
+                usabilidade.</p>
+            </div>
+          </div>
+
+          <!-- Prog Dispositivos Móveis II -->
+          <div class="matrix-card glass-card" data-category="tecnica">
+            <div class="card-top">
+              <span class="badge badge-cyan"><i class="fa-solid fa-code"></i> Técnica Aplicada</span>
+              <span class="disc-code">6º Período</span>
+            </div>
+            <h3><i class="fa-solid fa-mobile-screen-button"></i> Prog. p/ Dispositivos Móveis II</h3>
+            <div class="contrib-box">
+              <h4><i class="fa-solid fa-gear"></i> Como contribui</h4>
+              <p>Apoio à arquitetura móvel, navegação, consumo de APIs, persistência local e geração de build. Em
+                projetos web, apoia a responsividade e a experiência mobile (PWA).</p>
+            </div>
+            <div class="evidence-box">
+              <h4><i class="fa-solid fa-file-contract"></i> Evidência Interdisciplinar</h4>
+              <p>Fluxo móvel implementado, integração com API, build demonstrável (.apk/PWA) e relatório de testes em
+                múltiplos dispositivos.</p>
+            </div>
+          </div>
+
+          <!-- Inteligência Artificial -->
+          <div class="matrix-card glass-card" data-category="tecnica">
+            <div class="card-top">
+              <span class="badge badge-purple"><i class="fa-solid fa-wand-magic-sparkles"></i> Análise de
+                Oportunidade</span>
+              <span class="disc-code">6º Período</span>
+            </div>
+            <h3><i class="fa-solid fa-brain"></i> Inteligência Artificial</h3>
+            <div class="contrib-box">
+              <h4><i class="fa-solid fa-gear"></i> Como contribui</h4>
+              <p>Análise de oportunidade do problema da instituição para aplicação de IA (classificação, recomendação,
+                busca inteligente, automação ou assistência), abordando dados, limites e ética.</p>
+            </div>
+            <div class="evidence-box">
+              <h4><i class="fa-solid fa-file-contract"></i> Evidência Interdisciplinar</h4>
+              <p>Diagnóstico de aplicabilidade de IA, protótipo inteligente (quando pertinente) ou parecer técnico de
+                não aplicabilidade.</p>
+            </div>
+          </div>
+
+          <!-- Inglês para Fins Acadêmicos -->
+          <div class="matrix-card glass-card" data-category="humanas">
+            <div class="card-top">
+              <span class="badge badge-amber"><i class="fa-solid fa-book"></i> Documentação</span>
+              <span class="disc-code">6º Período</span>
+            </div>
+            <h3><i class="fa-solid fa-language"></i> Inglês para Fins Acadêmicos</h3>
+            <div class="contrib-box">
+              <h4><i class="fa-solid fa-gear"></i> Como contribui</h4>
+              <p>Suporte técnico para redação do título, resumo (Abstract), palavras-chave (Keywords), vocabulário
+                técnico internacional e README do repositório no GitHub.</p>
+            </div>
+            <div class="evidence-box">
+              <h4><i class="fa-solid fa-file-contract"></i> Evidência Interdisciplinar</h4>
+              <p>Abstract revisado, Keywords padronizadas, README técnico em inglês e glossário técnico do projeto.</p>
+            </div>
+          </div>
+
+          <!-- Responsabilidade Socioambiental e Políticas Públicas -->
+          <div class="matrix-card glass-card" data-category="humanas">
+            <div class="card-top">
+              <span class="badge badge-emerald"><i class="fa-solid fa-tree"></i> Impacto Social</span>
+              <span class="disc-code">6º Período</span>
+            </div>
+            <h3><i class="fa-solid fa-leaf"></i> Resp. Socioambiental e Pol. Públicas</h3>
+            <div class="contrib-box">
+              <h4><i class="fa-solid fa-gear"></i> Como contribui</h4>
+              <p>Análise dos impactos socioambientais da tecnologia, sustentabilidade digital, benefício público para a
+                instituição atendida e alinhamento com políticas públicas.</p>
+            </div>
+            <div class="evidence-box">
+              <h4><i class="fa-solid fa-file-contract"></i> Evidência Interdisciplinar</h4>
+              <p>Matriz de impactos socioambientais, indicadores de benefício social e capítulo de responsabilidade
+                social no relatório.</p>
+            </div>
+          </div>
+
+          <!-- Direitos Humanos -->
+          <div class="matrix-card glass-card" data-category="humanas">
+            <div class="card-top">
+              <span class="badge badge-emerald"><i class="fa-solid fa-hands-holding-child"></i> Ética & Inclusão</span>
+              <span class="disc-code">6º Período</span>
+            </div>
+            <h3><i class="fa-solid fa-scale-balanced"></i> Direitos Humanos</h3>
+            <div class="contrib-box">
+              <h4><i class="fa-solid fa-gear"></i> Como contribui</h4>
+              <p>Acessibilidade (WCAG), inclusão digital, privacidade (LGPD), não discriminação, respeito a usuários
+                vulneráveis e avaliação de impactos éticos da solução.</p>
+            </div>
+            <div class="evidence-box">
+              <h4><i class="fa-solid fa-file-contract"></i> Evidência Interdisciplinar</h4>
+              <p>Checklist de acessibilidade e direitos humanos, análise ética e requisitos de privacidade dos usuários.
+              </p>
+            </div>
+          </div>
+
+          <!-- PEI II Integ -->
+          <div class="matrix-card glass-card highlight-card" data-category="essencial">
+            <div class="card-top">
+              <span class="badge badge-gold"><i class="fa-solid fa-crown"></i> Núcleo de Convergência</span>
+              <span class="disc-code">PEI II</span>
+            </div>
+            <h3><i class="fa-solid fa-diagram-project"></i> Projeto Extensionista Integrador II</h3>
+            <div class="contrib-box">
+              <h4><i class="fa-solid fa-gear"></i> Função Integradora</h4>
+              <p>Articular todas as contribuições das disciplinas, coordenar as etapas de desenvolvimento, promover a
+                validação com a instituição externa e aprovar a defesa.</p>
+            </div>
+            <div class="evidence-box">
+              <h4><i class="fa-solid fa-file-contract"></i> Entregável Consolidado</h4>
+              <p>Software finalizado, relatório completo, validação externa formalizada e defesa pública do projeto.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECTION 3: PRIORIDADES E DIRETRIZES -->
+      <section id="prioridades" class="tab-content">
+        <div class="section-title">
+          <h2>Prioridades das Integrações Curriculares</h2>
+          <p>As disciplinas colaboram em diferentes níveis de intensidade para otimizar o aprendizado e respeitar a
+            natureza de cada projeto.</p>
+        </div>
+
+        <div class="prio-container">
+
+          <!-- Prio 1 -->
+          <div class="prio-card glass-card border-rose">
+            <div class="prio-header">
+              <span class="prio-num">01</span>
+              <div>
+                <h3>Qualidade de Software</h3>
+                <span class="badge badge-rose">Integração Universal e Essencial</span>
+              </div>
+            </div>
+            <p>É a colaboração mais direta e universal do semestre. Todo projeto de software necessita de testes e
+              validação com os usuários.</p>
+            <div class="prio-box">
+              <h4><i class="fa-solid fa-handshake"></i> Acordo Pedagógico Proposto</h4>
+              <p>Adoção de um <strong>modelo único e padronizado</strong> de Plano de Testes, Casos de Teste, Relatório
+                de Falhas e Checklist de Usabilidade, válido para ambas as disciplinas (sem trabalho duplicado!).</p>
+            </div>
+          </div>
+
+          <!-- Prio 2 -->
+          <div class="prio-card glass-card border-cyan">
+            <div class="prio-header">
+              <span class="prio-num">02</span>
+              <div>
+                <h3>Programação para Dispositivos Móveis II</h3>
+                <span class="badge badge-cyan">Conforme a Natureza do Projeto</span>
+              </div>
+            </div>
+            <p>A integração ocorre de forma flexível de acordo com a arquitetura escolhida pelo grupo:</p>
+            <ul class="prio-list">
+              <li><strong>Projetos Nativos/Híbridos Móveis:</strong> Contribuição técnica direta e completa (APIs,
+                telas, build).</li>
+              <li><strong>Projetos Web Responsivos/PWA:</strong> Avaliação da experiência e navegação em dispositivos
+                móveis.</li>
+              <li><strong>Projetos Exclusivamente Desktop:</strong> Contribuição opcional ou estudo de viabilidade
+                móvel.</li>
+            </ul>
+          </div>
+
+          <!-- Prio 3 -->
+          <div class="prio-card glass-card border-purple">
+            <div class="prio-header">
+              <span class="prio-num">03</span>
+              <div>
+                <h3>Inteligência Artificial</h3>
+                <span class="badge badge-purple">Análise de Oportunidade (Não Obrigatório)</span>
+              </div>
+            </div>
+            <p>A IA entra como <em>estudo de viabilidade e oportunidade</em>, evitando a inclusão artificial ou
+              inadequada de chatbots/modelos em softwares simples.</p>
+            <div class="prio-outcomes">
+              <span class="pill"><i class="fa-solid fa-check"></i> Funcionalidade IA</span>
+              <span class="pill"><i class="fa-solid fa-check"></i> Protótipo Experimental</span>
+              <span class="pill"><i class="fa-solid fa-check"></i> Estudo de Viabilidade</span>
+              <span class="pill"><i class="fa-solid fa-check"></i> Justificativa Técnica de Não Uso</span>
+            </div>
+          </div>
+
+          <!-- Vertical Integration Card -->
+          <div class="glass-card full-width">
+            <h3><i class="fa-solid fa-layer-group"></i> Sustentação da Integração Vertical (Disciplinas Anteriores)</h3>
+            <p>As disciplinas de semestres passados continuam fundamentando a execução do projeto:</p>
+            <div class="vertical-grid">
+              <div class="v-item"><strong>PEI I:</strong> Requisitos e MVP</div>
+              <div class="v-item"><strong>Gestão de Projetos:</strong> Cronograma e Riscos</div>
+              <div class="v-item"><strong>Eng. de Software:</strong> Arquitetura e UML</div>
+              <div class="v-item"><strong>Prog. Web I/II:</strong> Back-end e APIs</div>
+              <div class="v-item"><strong>Banco de Dados I/II:</strong> Modelagem e SQL</div>
+              <div class="v-item"><strong>Segurança:</strong> Auth e Proteção LGPD</div>
+              <div class="v-item"><strong>IHC:</strong> Prototipagem e UX</div>
+              <div class="v-item"><strong>Estatística:</strong> Análise de Pesquisas</div>
+              <div class="v-item"><strong>Comunicação & Expressão:</strong> Redação Técnica</div>
+              <div class="v-item"><strong>Ética e Legislação:</strong> Licenças e Direitos</div>
+              <div class="v-item"><strong>Governança de TI:</strong> Alinhamento com Processos</div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECTION 4: CRONOGRAMA INTEGRADO -->
+      <section id="cronograma" class="tab-content">
+        <div class="section-title">
+          <h2>Cronograma Integrado em 4 Etapas</h2>
+          <p>Acompanhamento estruturado das entregas interdisciplinares ao longo do semestre 2026.2.</p>
+        </div>
+
+        <div class="timeline">
+
+          <!-- Etapa 1 -->
+          <div class="timeline-step glass-card">
+            <div class="step-badge">Etapa 1</div>
+            <div class="step-date"><i class="fa-regular fa-calendar"></i> 03 de Agosto a 31 de Agosto</div>
+            <h3>Diagnóstico e Planejamento</h3>
+            <p>Recuperação do projeto do PEI I, análise dos feedbacks da instituição externa e planejamento das frentes
+              interdisciplinares.</p>
+
+            <div class="step-details">
+              <div>
+                <h4><i class="fa-solid fa-list-check"></i> Ações Chave</h4>
+                <ul>
+                  <li>Revisão de requisitos e backlog</li>
+                  <li>Atualização do escopo e cronograma</li>
+                  <li>Diagnóstico de oportunidade para IA</li>
+                  <li>Identificação de impactos sociais/direitos humanos</li>
+                </ul>
+              </div>
+              <div>
+                <h4><i class="fa-solid fa-box"></i> Produtos / Entregáveis</h4>
+                <ul>
+                  <li>Ficha de Continuidade do Projeto</li>
+                  <li>Backlog Atualizado</li>
+                  <li>Diagnóstico Técnico de IA</li>
+                  <li>Matriz Inicial de Impactos Socioambientais</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Etapa 2 -->
+          <div class="timeline-step glass-card">
+            <div class="step-badge badge-cyan">Etapa 2</div>
+            <div class="step-date"><i class="fa-regular fa-calendar"></i> 07 de Setembro a 05 de Outubro (Avaliação A1)
+            </div>
+            <h3>Desenvolvimento e 1ª Versão Funcional</h3>
+            <p>Foco na construção das funcionalidades principais, integrações de APIs e estruturação do plano de testes.
+            </p>
+
+            <div class="step-details">
+              <div>
+                <h4><i class="fa-solid fa-users"></i> Disciplinas Ativas</h4>
+                <p>Prog. Dispositivos Móveis II, Qualidade de Software, Web e Banco de Dados.</p>
+              </div>
+              <div>
+                <h4><i class="fa-solid fa-box"></i> Produtos / Entregáveis (A1)</h4>
+                <ul>
+                  <li>Incremento de software funcional</li>
+                  <li>Integração de telas, serviços e banco</li>
+                  <li>Plano Inicial de Testes & Casos de Teste</li>
+                  <li>Relatório Parcial de Acompanhamento (A1)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Etapa 3 -->
+          <div class="timeline-step glass-card">
+            <div class="step-badge badge-rose">Etapa 3</div>
+            <div class="step-date"><i class="fa-regular fa-calendar"></i> 12 de Outubro a 16 de Novembro</div>
+            <h3>Qualidade, Segurança e Validação Externa</h3>
+            <p>Execução dos testes integrados, revisão de segurança, acessibilidade e testes diretos com os usuários da
+              instituição externa.</p>
+
+            <div class="step-details">
+              <div>
+                <h4><i class="fa-solid fa-users"></i> Disciplinas Ativas</h4>
+                <p>Qualidade de Software, Direitos Humanos, Segurança da Informação, IHC e Resp. Socioambiental.</p>
+              </div>
+              <div>
+                <h4><i class="fa-solid fa-box"></i> Produtos / Entregáveis</h4>
+                <ul>
+                  <li>Relatório de defeitos e correções</li>
+                  <li>Checklist de Segurança e Privacidade (LGPD)</li>
+                  <li>Avaliação de Usabilidade e Acessibilidade</li>
+                  <li>Validação formalizada com a Instituição Parceira</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Etapa 4 -->
+          <div class="timeline-step glass-card highlight-step">
+            <div class="step-badge badge-gold">Etapa 4</div>
+            <div class="step-date"><i class="fa-regular fa-calendar"></i> 23 de Novembro a 07 de Dezembro (Avaliação A2)
+            </div>
+            <h3>Finalização, Documentação e Defesa</h3>
+            <p>Consolidação do produto final, revisão técnica da documentação acadêmica e apresentação para a banca
+              examinadora.</p>
+
+            <div class="step-details">
+              <div>
+                <h4><i class="fa-solid fa-users"></i> Disciplinas Ativas</h4>
+                <p>Inglês para Fins Acadêmicos, PEI II, Qualidade e Corpo Docente.</p>
+              </div>
+              <div>
+                <h4><i class="fa-solid fa-box"></i> Produtos / Entregáveis (A2)</h4>
+                <ul>
+                  <li>Versão Definitiva do Software</li>
+                  <li>Relatório Final do PEI II</li>
+                  <li>Abstract & Keywords em Inglês</li>
+                  <li>Manual de Utilização & Apresentação Oral</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECTION 5: ENVOLVIMENTO DOCENTE -->
+      <section id="docentes" class="tab-content">
+        <div class="section-title">
+          <h2>Modalidades Práticas de Envolvimento Docente</h2>
+          <p>A colaboração dos professores ocorre de forma orgânica e integrada, sem criar projetos isolados.</p>
+        </div>
+
+        <div class="grid-3col">
+
+          <div class="glass-card modal-card">
+            <div class="modal-icon"><i class="fa-solid fa-chalkboard"></i></div>
+            <h3>1. Oficina Temática</h3>
+            <p>Encontro presencial ou síncrono de 30 a 60 min focado em um tópico específico (Ex: planejamento de
+              testes, dicas de IA, UX mobile).</p>
+          </div>
+
+          <div class="glass-card modal-card">
+            <div class="modal-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+            <h3>2. Checklist Especializado</h3>
+            <p>O professor fornece um guia/checklist padronizado para os estudantes aplicarem ao próprio projeto do PEI
+              II.</p>
+          </div>
+
+          <div class="glass-card modal-card">
+            <div class="modal-icon"><i class="fa-solid fa-user-doctor"></i></div>
+            <h3>3. Clínica de Projetos</h3>
+            <p>Sessão de mentoria sob demanda para equipes com desafios técnicos ou conceituais específicos na área do
+              docente.</p>
+          </div>
+
+          <div class="glass-card modal-card">
+            <div class="modal-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h3>4. Revisão de Artefato</h3>
+            <p>Avaliação técnica de artefatos específicos (ex: revisão do Abstract em Inglês, Plano de Testes ou Matriz
+              Socioambiental).</p>
+          </div>
+
+          <div class="glass-card modal-card">
+            <div class="modal-icon"><i class="fa-solid fa-award"></i></div>
+            <h3>5. Participação na Banca</h3>
+            <p>Presença de docentes convidados nas bancas da A1 ou A2 para avaliar aspectos de suas respectivas
+              especialidades.</p>
+          </div>
+
+          <div class="glass-card modal-card">
+            <div class="modal-icon"><i class="fa-solid fa-arrows-rotate"></i></div>
+            <h3>6. Atividade Compartilhada</h3>
+            <p>Uma mesma produção entrega valor para o PEI II e conta como atividade prática na disciplina colaboradora.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Directing Rule Card -->
+        <div class="glass-card golden-rule">
+          <div class="rule-icon"><i class="fa-solid fa-shield-cat"></i></div>
+          <div>
+            <h3>Regra de Ouro da Interdisciplinaridade</h3>
+            <p><strong>"A interdisciplinaridade deve produzir integração, e não acúmulo de tarefas."</strong> Os
+              estudantes mantém um único software, uma única documentação e um único plano de testes, avaliados por
+              critérios específicos pelas disciplinas correspondentes.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: DOSSIÊ INTERDISCIPLINAR -->
+      <section id="dossie" class="tab-content">
+        <div class="section-title">
+          <h2>Dossiê Interdisciplinar do Projeto</h2>
+          <p>Repositório único com os 15 artefatos que comprovam o desenvolvimento da solução.</p>
+        </div>
+
+        <!-- Progress Stats Bar -->
+        <div class="glass-card progress-card">
+          <div class="progress-info">
+            <span>Progresso da Checklist do Dossiê</span>
+            <strong id="dossierPercent">0% (0 / 15 Artefatos)</strong>
+          </div>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" id="dossierProgressBar" style="width: 0%;"></div>
+          </div>
+        </div>
+
+        <div class="dossier-checklist-grid" id="dossierGrid">
+          <!-- JS dynamic generation -->
+        </div>
+      </section>
+
+      <!-- SECTION 7: TEXTO DO PLANO DE ENSINO -->
+      <section id="texto-oficial" class="tab-content">
+        <div class="section-title">
+          <h2>Texto Recomendado para o Plano de Ensino</h2>
+          <p>Proposta de redação formal para a seção de interdisciplinaridade no Plano de Ensino do PEI II.</p>
+        </div>
+
+        <div class="glass-card text-proposal-card">
+          <div class="text-card-header">
+            <h3><i class="fa-solid fa-file-lines"></i> Seção: Interdisciplinaridade do Componente</h3>
+            <button class="btn btn-cyan" id="copyTextBtn"><i class="fa-solid fa-copy"></i> Copiar Texto
+              Formatado</button>
+          </div>
+
+          <div class="text-content-box" id="officialText">
+            <p>No semestre 2026.2, o Projeto Extensionista Integrador II será desenvolvido de maneira articulada aos
+              conhecimentos construídos nos componentes curriculares anteriores e às disciplinas ofertadas
+              simultaneamente no 6º período. A integração vertical compreenderá a aplicação dos conhecimentos
+              provenientes do Projeto Extensionista Integrador I, Elaboração e Gestão de Projetos, Engenharia de
+              Software, Programação para Web, Programação para Dispositivos Móveis, Banco de Dados, Interface
+              Humano-Computador e Segurança da Informação.</p>
+
+            <p>A integração horizontal ocorrerá especialmente com as disciplinas de Inteligência Artificial, Programação
+              para Dispositivos Móveis II, Qualidade de Software, Inglês para Fins Acadêmicos, Responsabilidade
+              Socioambiental e Políticas Públicas e Direitos Humanos. Esses componentes contribuirão, respectivamente,
+              para a análise da aplicabilidade de técnicas inteligentes; o desenvolvimento e a integração de soluções
+              móveis; a definição e execução dos processos de qualidade e testes; a elaboração da documentação acadêmica
+              e técnica; a análise dos impactos sociais e ambientais; e a observância da acessibilidade, da privacidade,
+              da inclusão e dos direitos dos usuários.</p>
+
+            <p>As contribuições interdisciplinares serão evidenciadas por meio dos artefatos produzidos pelas equipes,
+              incluindo documentação técnica, código-fonte, plano e resultados dos testes, análise de impactos,
+              instrumentos de validação, relatório final e apresentação da solução. Sempre que possível, serão adotadas
+              atividades e entregas compartilhadas entre os componentes curriculares, evitando a duplicidade de
+              trabalhos e fortalecendo a aplicação integrada dos conhecimentos na resolução do problema identificado
+              junto à instituição externa.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="glass-footer">
+      <p>Projeto Extensionista Integrador II — TADS - UNITIS • 2026.2</p>
+    </footer>
+
+  </div>
+
+  <!-- FULLSCREEN PRESENTATION MODAL (SLIDE DECK) -->
+  <div class="presentation-modal" id="presentationModal">
+    <div class="presentation-controls">
+      <button class="btn-close" id="closePresentationBtn" title="Fechar Apresentação (Esc)"><i
+          class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <div class="slide-container">
+
+      <!-- Slide 1 -->
+      <div class="slide active" data-slide="1">
+        <span class="slide-num">Slide 1 de 7</span>
+        <div class="slide-tag"><i class="fa-solid fa-layer-group"></i> Visão Geral</div>
+        <h2>1. Contextualização do PEI II</h2>
+        <p class="slide-subtitle">O ponto de convergência prática do curso</p>
+        <div class="slide-grid">
+          <div class="slide-card glass-card">
+            <i class="fa-solid fa-clock icon-lg"></i>
+            <h3>Carga Horária</h3>
+            <p><strong>60 Horas Extensionistas</strong> focadas em impacto social real para uma instituição externa.</p>
+          </div>
+          <div class="slide-card glass-card">
+            <i class="fa-solid fa-seedling icon-lg"></i>
+            <h3>Origem dos Projetos</h3>
+            <p>Evolução direta do <strong>MVP construído no PEI I</strong> (5º período).</p>
+          </div>
+          <div class="slide-card glass-card">
+            <i class="fa-solid fa-trophy icon-lg"></i>
+            <h3>Meta Final</h3>
+            <p>Entregar uma <strong>solução funcional validada</strong> com relatório final e documentação técnica
+              completa.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide" data-slide="2">
+        <span class="slide-num">Slide 2 de 7</span>
+        <div class="slide-tag"><i class="fa-solid fa-bullseye"></i> Propósito</div>
+        <h2>2. Objetivo da Integração</h2>
+        <p class="slide-subtitle">Conectar teoria acadêmica e prática profissional</p>
+        <div class="slide-box glass-card">
+          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+          <h3>"O PEI II não pretende absorver o conteúdo das outras disciplinas, mas oferecer um ambiente real para que
+            esses conteúdos sejam aplicados, integrados, demonstrados e avaliados."</h3>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="slide" data-slide="3">
+        <span class="slide-num">Slide 3 de 7</span>
+        <div class="slide-tag"><i class="fa-solid fa-arrow-up-right-dots"></i> Fundamentação</div>
+        <h2>3. Integração Vertical</h2>
+        <p class="slide-subtitle">Disciplinas de semestres anteriores que fornecem a base técnica</p>
+        <div class="vertical-slide-grid">
+          <div class="v-slide-card"><span>PEI I</span> (MVP & Requisitos)</div>
+          <div class="v-slide-card"><span>Eng. Software</span> (Arquitetura & UML)</div>
+          <div class="v-slide-card"><span>Prog. Web I/II</span> (APIs & Frontend)</div>
+          <div class="v-slide-card"><span>Banco de Dados</span> (Modelagem & SQL)</div>
+          <div class="v-slide-card"><span>Segurança</span> (Auth & Proteção)</div>
+          <div class="v-slide-card"><span>IHC</span> (UX & Usabilidade)</div>
+        </div>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="slide" data-slide="4">
+        <span class="slide-num">Slide 4 de 7</span>
+        <div class="slide-tag"><i class="fa-solid fa-arrows-split-up-and-left"></i> Sincronismo 2026.2</div>
+        <h2>4. Integração Horizontal (6º Período)</h2>
+        <p class="slide-subtitle">As 6 disciplinas que atuam simultaneamente no semestre</p>
+        <div class="horiz-slide-list">
+          <div class="h-item"><i class="fa-solid fa-brain"></i> <strong>Inteligência Artificial:</strong> Oportunidade e
+            viabilidade de modelos</div>
+          <div class="h-item"><i class="fa-solid fa-mobile-screen"></i> <strong>PDM II:</strong> Desenvolvimento móvel
+            ou responsividade</div>
+          <div class="h-item"><i class="fa-solid fa-shield-halved"></i> <strong>Qualidade de Software:</strong> Plano de
+            testes, defeitos e usabilidade</div>
+          <div class="h-item"><i class="fa-solid fa-language"></i> <strong>Inglês Acadêmico:</strong> Abstract, Keywords
+            e README no GitHub</div>
+          <div class="h-item"><i class="fa-solid fa-leaf"></i> <strong>Resp. Socioambiental:</strong> Matriz de impactos
+            e sustentabilidade</div>
+          <div class="h-item"><i class="fa-solid fa-scale-balanced"></i> <strong>Direitos Humanos:</strong> WCAG, LGPD e
+            inclusão</div>
+        </div>
+      </div>
+
+      <!-- Slide 5 -->
+      <div class="slide" data-slide="5">
+        <span class="slide-num">Slide 5 de 7</span>
+        <div class="slide-tag"><i class="fa-solid fa-table-cells"></i> Entregáveis</div>
+        <h2>5. Matriz de Contribuições & Evidências</h2>
+        <p class="slide-subtitle">Como as produções se transformam em evidências de avaliação</p>
+        <table class="slide-table glass-card">
+          <thead>
+            <tr>
+              <th>Disciplina</th>
+              <th>Produto Compartilhado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Qualidade de Software</td>
+              <td>Plano de Testes + Relatório de Defeitos + Usabilidade</td>
+            </tr>
+            <tr>
+              <td>PDM II</td>
+              <td>Versão Móvel Funcional ou Avaliação Responsive PWA</td>
+            </tr>
+            <tr>
+              <td>Inteligência Artificial</td>
+              <td>Diagnóstico de IA / Protótipo ou Justificativa Técnica</td>
+            </tr>
+            <tr>
+              <td>Inglês Acadêmico</td>
+              <td>Abstract + Keywords + README Internacional</td>
+            </tr>
+            <tr>
+              <td>Resp. Socioambiental & DH</td>
+              <td>Matriz de Impactos + Checklist de Acessibilidade/LGPD</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Slide 6 -->
+      <div class="slide" data-slide="6">
+        <span class="slide-num">Slide 6 de 7</span>
+        <div class="slide-tag"><i class="fa-solid fa-timeline"></i> Fluxo do Semestre</div>
+        <h2>6. Cronograma de Participação</h2>
+        <div class="slide-steps">
+          <div class="s-step">
+            <span class="s-badge">Ago</span>
+            <h4>Etapa 1: Diagnóstico</h4>
+            <p>Ficha de continuidade, backlog e diagnóstico de IA.</p>
+          </div>
+          <div class="s-step">
+            <span class="s-badge">Set-Out</span>
+            <h4>Etapa 2: A1</h4>
+            <p>1ª Versão funcional, APIs e Plano de Testes.</p>
+          </div>
+          <div class="s-step">
+            <span class="s-badge">Out-Nov</span>
+            <h4>Etapa 3: Validação</h4>
+            <p>Testes com usuários da instituição e checklist LGPD.</p>
+          </div>
+          <div class="s-step">
+            <span class="s-badge">Nov-Dez</span>
+            <h4>Etapa 4: A2 & Defesa</h4>
+            <p>Relatório final, Abstract e apresentação pública.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 7 -->
+      <div class="slide" data-slide="7">
+        <span class="slide-num">Slide 7 de 7</span>
+        <div class="slide-tag"><i class="fa-solid fa-handshake"></i> Pactuação</div>
+        <h2>7. Acordos entre Docentes & Diretrizes</h2>
+        <p class="slide-subtitle">Engajamento orgânico sem sobrecarregar os estudantes</p>
+        <div class="slide-agreements grid-2col">
+          <div class="glass-card">
+            <h4><i class="fa-solid fa-shield-halved"></i> Princípios de Execução</h4>
+            <ul>
+              <li><strong>Zero Duplicidade:</strong> Um único repositório e relatório.</li>
+              <li><strong>Artefato Único:</strong> Plano de testes validado em ambas as matérias.</li>
+              <li><strong>Flexibilidade:</strong> IA e Mobile integrados segundo o perfil do projeto.</li>
+            </ul>
+          </div>
+          <div class="glass-card">
+            <h4><i class="fa-solid fa-users"></i> Formas de Participação</h4>
+            <ul>
+              <li>Oficinas temáticas de 30-60 min.</li>
+              <li>Checklists e roteiros de autoavaliação.</li>
+              <li>Participação cruzada nas bancas da A1/A2.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Slide Navigation Footer -->
+    <div class="slide-footer">
+      <button class="btn btn-glass" id="prevSlideBtn"><i class="fa-solid fa-chevron-left"></i> Anterior</button>
+      <div class="slide-dots" id="slideDots"></div>
+      <button class="btn btn-cyan" id="nextSlideBtn">Próximo <i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
